@@ -19,20 +19,33 @@
 
 I study chemical engineering at IIT Madras and build machine-learning and software systems. I care less about the demo than about the numbers behind it: the precision and the recall, the ablation and its caveat, the test that fails when a rupee goes missing.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-  <img alt="Now, December 2026: building Raha at Nirmaan, the IIT Madras pre-incubator; getting UnitOpsBench ready for release; looking for a summer 2027 research internship in machine learning for chemical engineering." src="assets/now-light.svg" width="100%">
-</picture>
+### Now <sub>December 2026</sub>
+
+- Building **Raha** at Nirmaan, the IIT Madras pre-incubator.
+- Getting **UnitOpsBench**, a benchmark of chemical engineering calculations for language models, ready for release.
+- Looking for a **summer 2027 research internship** in machine learning for chemical engineering. [Email me](mailto:aletidhanush9999@gmail.com).
 
 ### Selected work
 
-| Project | What I measured |
-| :-- | :-- |
-| **[Raha](https://raha.software)**<br><sub>Evidence that an Indian freelancer’s foreign income is a 0% GST export: a FIRA for every foreign payment, and a Letter of Undertaking on file. Founder and sole engineer; pre-incubated at Nirmaan, IIT Madras. Code private.</sub> | `live` `170+ tests` `−7/+45-day match window` `2% tolerance` |
-| **UnitOpsBench** · *coming soon*<br><sub>Chemical engineering calculations for language models, regenerated from a seed and graded by physics code.</sub> | `8 problem families` `no model results yet` |
-| **[Induction heads in GPT-2 small](https://github.com/DhanushAleti/gpt2-induction-heads)**<br><sub>Scored every attention head on repeated random tokens, then ablated the strongest. The write-up separates “contributes” from “implements”.</sub> | `144 heads` `L5H5 score 0.942` `logit 15.66 → 14.23` `5 of 5 sequences` |
-| **[Nostro](https://github.com/DhanushAleti/nostro)**<br><sub>Remittance-to-invoice reconciliation that ships with a harness measuring its own accuracy. Razorpay AI Buildathon, Track 04.</sub> | `96.52% precision` `81.62% recall` `₹0 under-declared` `105 tests` |
-| **[Landed](https://github.com/DhanushAleti/landed)**<br><sub>An agent that plans your first 30 days in a new city, critiques its own picks and can’t invent a place. Qloo Agentic Hackathon.</sub> | `≤ 2 critique rounds` `4 live-API failures fixed` `29 tests` |
+**[Raha](https://raha.software)** · <sub>founder and sole engineer · Nirmaan pre-incubator, IIT Madras · code private</sub><br>
+Evidence that an Indian freelancer’s foreign income is a 0% GST export: a FIRA for every foreign payment, and a Letter of Undertaking on file.<br>
+`live` `170+ tests` `−7/+45‑day match window` `2% tolerance`
+
+**UnitOpsBench** · <sub>coming soon</sub><br>
+Chemical engineering calculations for language models, regenerated from a seed and graded by physics code.<br>
+`8 problem families` `no model results yet`
+
+**[Induction heads in GPT-2 small](https://github.com/DhanushAleti/gpt2-induction-heads)** · <sub>mechanistic interpretability · Aug 2026</sub><br>
+Scored every attention head on repeated random tokens, then ablated the strongest. The write-up separates “contributes” from “implements”.<br>
+`144 heads` `L5H5 score 0.942` `logit 15.66 → 14.23` `5 of 5 sequences`
+
+**[Nostro](https://github.com/DhanushAleti/nostro)** · <sub>Razorpay AI Buildathon, Track 04 · Aug–Sep 2026</sub><br>
+Remittance-to-invoice reconciliation that ships with a harness measuring its own accuracy.<br>
+`96.52% precision` `81.62% recall` `₹0 under‑declared` `105 tests`
+
+**[Landed](https://github.com/DhanushAleti/landed)** · <sub>Qloo Agentic Hackathon · Oct 2026</sub><br>
+An agent that plans your first 30 days in a new city, critiques its own picks and can’t invent a place.<br>
+`≤ 2 critique rounds` `4 live‑API failures fixed` `29 tests`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">

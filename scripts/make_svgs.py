@@ -3,7 +3,7 @@
 
     python3 scripts/make_svgs.py
 
-No dependencies. Writes assets/{header,now,method}-{light,dark}.svg.
+No dependencies. Writes assets/{header,method}-{light,dark}.svg.
 
 Rules the SVGs follow, because GitHub shows them through <img>:
 - No scripts and no external resources (fonts, images). Text uses system font
@@ -92,45 +92,13 @@ def header(t):
 {"".join(ticks)}
 <path class="pointer" d="M{pointer_x} 60 l-4.5 7 h9 z" fill="{t["accent"]}"/>
 <text class="serif rise" style="animation-delay:.1s" x="90" y="128" font-size="58" font-weight="500" letter-spacing="-1" fill="{t["ink"]}">Dhanush Aleti</text>
-<text class="serif rise" style="animation-delay:.25s" x="92" y="171" font-size="25" font-style="italic" fill="{t["ink2"]}">I build software, then measure whether it worked.</text>
-<text class="mono rise" style="animation-delay:.4s" x="92" y="214" font-size="13.5" letter-spacing="0.3" fill="{t["ink3"]}">Chemical engineering, IIT Madras  ·  Founder, Raha</text>
+<text class="serif rise" style="animation-delay:.25s" x="92" y="171" font-size="27" font-style="italic" fill="{t["ink2"]}">I build software, then measure whether it worked.</text>
+<text class="mono rise" style="animation-delay:.4s" x="92" y="216" font-size="15" letter-spacing="0.2" fill="{t["ink3"]}">Chemical engineering, IIT Madras  ·  Founder, Raha</text>
 """
     return svg(w, h, "Dhanush Aleti",
                "I build software, then measure whether it worked. Chemical engineering at IIT Madras; founder of Raha.",
                css, body)
 
-
-NOW_ITEMS = [
-    "Building Raha at Nirmaan, the IIT Madras pre-incubator",
-    "Getting UnitOpsBench ready for release",
-    "Looking for a summer 2027 research internship in ML for chemical engineering",
-]
-
-
-def now(t):
-    w, h = 840, 160
-    rows = []
-    for i, item in enumerate(NOW_ITEMS):
-        y = 56 + i * 34
-        d = 0.3 + i * 0.6
-        rows.append(
-            f'<line class="dash" style="animation-delay:{d:.1f}s" x1="174" y1="{y - 6}" x2="186" y2="{y - 6}" '
-            f'stroke="{t["accent"]}" stroke-width="1.5"/>'
-            f'<text class="serif item" style="animation-delay:{d:.1f}s" x="198" y="{y}" font-size="16" '
-            f'fill="{t["ink"]}">{item}</text>')
-    css = """
-  .item { animation: lift .6s ease-out both; }
-  @keyframes lift { from { opacity: .25; } to { opacity: 1; } }
-  .dash { transform-box: fill-box; transform-origin: 0 50%; animation: grow .45s ease-out both; }
-  @keyframes grow { from { transform: scaleX(0); } to { transform: none; } }
-"""
-    body = f"""{card(w, h, t)}
-<text class="mono" x="32" y="56" font-size="13" letter-spacing="1.5" fill="{t["accent"]}">NOW</text>
-<text class="mono" x="32" y="78" font-size="12" fill="{t["ink3"]}">Dec 2026</text>
-<line x1="146" y1="28" x2="146" y2="{h - 28}" stroke="{t["rule"]}"/>
-{"".join(rows)}
-"""
-    return svg(w, h, "Now, December 2026", "Now: " + "; ".join(NOW_ITEMS) + ".", css, body)
 
 
 def method(t):
@@ -144,8 +112,8 @@ def method(t):
         parts.append(
             f'<g class="rise" style="animation-delay:{d:.1f}s">'
             f'<rect x="{cx - 95}" y="84" width="190" height="50" rx="8" fill="{t["bg2"]}" stroke="{t["rule"]}"/>'
-            f'<text class="serif" x="{cx}" y="115" font-size="20" text-anchor="middle" fill="{t["ink"]}">{label}</text>'
-            f'<text class="mono" x="{cx}" y="162" font-size="12.5" text-anchor="middle" fill="{t["ink3"]}">{cap}</text>'
+            f'<text class="serif" x="{cx}" y="116" font-size="22" text-anchor="middle" fill="{t["ink"]}">{label}</text>'
+            f'<text class="mono" x="{cx}" y="164" font-size="14" text-anchor="middle" fill="{t["ink3"]}">{cap}</text>'
             f'</g>')
     for i, (x1, x2) in enumerate([(255, 318), (515, 578)]):
         d = 0.4 + i * 0.8
@@ -163,7 +131,7 @@ def method(t):
         f'<path class="fade" style="animation-delay:3.0s;animation-duration:.15s" '
         f'd="M160 84 l-4.5 -9 h9 z" fill="{t["accent"]}"/>')
     parts.append(
-        f'<text class="mono fade" style="animation-delay:2.8s" x="290" y="46" font-size="12" text-anchor="middle" '
+        f'<text class="mono fade" style="animation-delay:2.8s" x="290" y="45" font-size="13.5" text-anchor="middle" '
         f'fill="{t["accent"]}">if it didn’t hold up</text>')
     body = f"""{card(w, h, t)}
 <text class="mono" x="32" y="40" font-size="13" letter-spacing="1.5" fill="{t["accent"]}">HOW I WORK</text>
@@ -177,7 +145,7 @@ def method(t):
 
 def main():
     OUT.mkdir(exist_ok=True)
-    for name, fn in [("header", header), ("now", now), ("method", method)]:
+    for name, fn in [("header", header), ("method", method)]:
         for theme, t in THEMES.items():
             path = OUT / f"{name}-{theme}.svg"
             path.write_text(fn(t), encoding="utf-8")
