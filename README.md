@@ -35,7 +35,7 @@ Evidence that an Indian freelancer’s foreign income is a 0% GST export: a FIRA
 Chemical engineering calculations for language models, regenerated from a seed and graded by physics code.<br>
 `8 problem families` `no model results yet`
 
-**[Induction heads in GPT-2 small](https://github.com/DhanushAleti/gpt2-induction-heads)** · <sub>mechanistic interpretability · Aug 2026</sub><br>
+**[Induction heads in GPT-2 small](https://github.com/DhanushAleti/gpt2-induction-heads)** · <sub>mechanistic interpretability · Aug 2026 · write-up and results; code not yet published</sub><br>
 Scored every attention head on repeated random tokens, then ablated the strongest. The write-up separates “contributes” from “implements”.<br>
 `144 heads` `L5H5 score 0.942` `logit 15.66 → 14.23` `5 of 5 sequences`
 
