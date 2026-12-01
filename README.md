@@ -1,131 +1,49 @@
-<div align="center">
+<a href="https://dhanushaleti.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Dhanush Aleti. I build software, then measure whether it worked. Chemical engineering at IIT Madras; founder of Raha." src="assets/header-light.svg" width="100%">
+  </picture>
+</a>
+
+<p>
+  <samp>
+    <a href="https://dhanushaleti.github.io">website</a>
+    &nbsp;·&nbsp;
+    <a href="https://raha.software">raha.software</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/dhanushaleti/">linkedin</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:aletidhanush9999@gmail.com">email</a>
+  </samp>
+</p>
+
+I study chemical engineering at IIT Madras and build machine-learning and software systems. I care less about the demo than about the numbers behind it: the precision and the recall, the ablation and its caveat, the test that fails when a rupee goes missing.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <img alt="Dhanush Aleti — AI Orchestrator, founder of Raha" width="100%" src="./light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+  <img alt="Now, December 2026: building Raha at Nirmaan, the IIT Madras pre-incubator; getting UnitOpsBench ready for release; looking for a summer 2027 research internship in machine learning for chemical engineering." src="assets/now-light.svg" width="100%">
 </picture>
 
-<br/><br/>
+### Selected work
 
-<a href="https://raha-iota.vercel.app"><img src="https://img.shields.io/badge/Raha-live-10B981?style=for-the-badge&labelColor=030712" alt="Raha — live"/></a>
-<a href="https://www.linkedin.com/in/dhanushaleti/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:aletidhanush9999@gmail.com"><img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/DhanushAleti"><img src="https://img.shields.io/badge/GitHub-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=DhanushAleti&label=Profile%20views&color=7c3aed&style=flat-square" alt="profile views"/>
-
-</div>
-
-<br/>
-
-## About
-
-I'm a founder and an **AI orchestrator**. I build companies the way you'd build a system:
-models, tools, and agents do the execution, and my job is deciding how the pieces fit,
-where the handoffs happen, and what to do when one of them fails.
-
-I run a one-person company. That means I ship the product, write the code, do the
-research, and talk to the customers — with an AI stack doing the volume work underneath.
-Right now all of that points at **Raha**.
-
-I build in public. Most of what I learn ends up as a repo here, including the rough parts.
-
-<br/>
-
-## Raha — creator taxes, handled
-
-**[raha-iota.vercel.app](https://raha-iota.vercel.app)** · live in production
-
-Tax and GST compliance built for Indian creators earning ₹20L–₹2Cr — the band that has
-outgrown a spreadsheet but isn't big enough for a full-time finance team.
-
-- **FIRC tracking** for foreign-income receipts
-- **GST-compliant invoicing** built to the actual filing format
-- **A live "set aside this much" counter**, so tax stops being a year-end surprise
-
-Every figure is presented as an estimate to be confirmed with a qualified CA — the
-product assists with compliance, it does not file on your behalf.
-
-Built solo, end to end: product definition, data model, auth, billing surface, and
-deployment. `Next.js` · `TypeScript` · `Supabase` · `Vercel` · 68 unit tests, production
-build green.
-
-<sub>Source is private — happy to walk through the code or architecture.</sub>
-
-<br/>
-
-## Selected Work
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Exoplanet Hunter (TESS)](https://github.com/DhanushAleti/exoplanet-hunter-tess)** | Transit-search pipeline over real NASA TESS light curves. Queries MAST, stitches and flattens light curves, runs a BLS periodogram, and logs candidate signals to a catalog. | `Python` `Lightkurve` `NumPy` |
-| **[GPT From Scratch](https://github.com/DhanushAleti/gpt-from-scratch-dhanush)** | A character-level GPT built from the ground up — tokenizer, bigram baseline, self-attention, and a small transformer. Implemented step by step rather than via a high-level library. | `Python` `PyTorch` |
-| **[Code Debugger Agent](https://github.com/DhanushAleti/code-debugger-agent)** | An AI agent that analyses code, diagnoses failures, and proposes fixes — built to shorten the debug loop. | `Python` `LLM tooling` |
-| **[RAG Pipeline](https://github.com/DhanushAleti/my-rag-project)** | Retrieval-augmented generation over a document corpus: chunking, embeddings, vector retrieval, and grounded answer synthesis. | `Python` `Embeddings` |
-| **[FounderFlow AI Toolkit](https://github.com/DhanushAleti/founderflow-ai-toolkit)** · [live ↗](https://bold-venture-ai.lovable.app) | The prompt and system layer behind how I run a one-person company — structured tools for thinking, validating, and growing. | `Prompt systems` |
-| **[EdList Dashboard](https://github.com/DhanushAleti/edlist-dashboard)** · [live ↗](https://edlist-dashboard.vercel.app/) | Project-management dashboard with a modern App Router frontend, typed end to end and deployed on Vercel. | `Next.js 15` `TypeScript` `Tailwind` |
-| **[OrbitalMind](https://github.com/DhanushAleti/orbitalmind)** | Orbital-mechanics and astrodynamics workbench — trajectory reasoning and simulation-style analysis. | `Python` `SciPy` |
-
-<br/>
-
-## Also In Progress
-
-Private while they take shape.
-
-| Project | What it is |
-|---|---|
-| **Project PHI** | AI-first product, full-stack, in active development. |
-| **Founder Copilot** | An AI second brain for founders — search, chat, and reason over startup documents with RAG. |
-
-<br/>
-
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,ts,js,react,nextjs,tailwind&theme=dark" alt="languages and frontend"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase,docker,aws,git,vercel&theme=dark" alt="backend, data and infra"/>
-
-</div>
-
-<br/>
-
-## Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=DhanushAleti&theme=transparent&hide_border=true&border_radius=8&ring=7C3AED&fire=22D3EE&currStreakLabel=7C3AED&sideNums=94A3B8&dates=64748B&sideLabels=94A3B8&currStreakNum=22D3EE" alt="contribution streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DhanushAleti&theme=react-dark&bg_color=00000000&color=94A3B8&line=7C3AED&point=22D3EE&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" alt="contribution activity graph"/>
-
-<br/>
+| Project | What I measured |
+| :-- | :-- |
+| **[Raha](https://raha.software)**<br><sub>Evidence that an Indian freelancer’s foreign income is a 0% GST export: a FIRA for every foreign payment, and a Letter of Undertaking on file. Founder and sole engineer; pre-incubated at Nirmaan, IIT Madras. Code private.</sub> | `live` `170+ tests` `−7/+45-day match window` `2% tolerance` |
+| **UnitOpsBench** · *coming soon*<br><sub>Chemical engineering calculations for language models, regenerated from a seed and graded by physics code.</sub> | `8 problem families` `no model results yet` |
+| **[Induction heads in GPT-2 small](https://github.com/DhanushAleti/gpt2-induction-heads)**<br><sub>Scored every attention head on repeated random tokens, then ablated the strongest. The write-up separates “contributes” from “implements”.</sub> | `144 heads` `L5H5 score 0.942` `logit 15.66 → 14.23` `5 of 5 sequences` |
+| **[Nostro](https://github.com/DhanushAleti/nostro)**<br><sub>Remittance-to-invoice reconciliation that ships with a harness measuring its own accuracy. Razorpay AI Buildathon, Track 04.</sub> | `96.52% precision` `81.62% recall` `₹0 under-declared` `105 tests` |
+| **[Landed](https://github.com/DhanushAleti/landed)**<br><sub>An agent that plans your first 30 days in a new city, critiques its own picks and can’t invent a place. Qloo Agentic Hackathon.</sub> | `≤ 2 critique rounds` `4 live-API failures fixed` `29 tests` |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhanushAleti/DhanushAleti/output/github-contribution-grid-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/DhanushAleti/DhanushAleti/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
+  <img alt="How I work: build (code, tests, a harness), then measure (precision, recall, ablations), then ship only what held up. If it didn’t hold up, back to build." src="assets/method-light.svg" width="100%">
 </picture>
 
-</div>
+### Also built
 
-<br/>
+- **[PHI](https://github.com/DhanushAleti/Fibonacci)**: a study of whether φ-retracement levels carry signal, built to be pre-registered. Its own null tests showed the original estimand fires on pure noise (false-positive rate 1.0), so it stays *not cleared* and reports no result.
+- **[NEXUS](https://github.com/DhanushAleti/NEXUS)**: provenance-aware memory for long-horizon agent work. 112 tests, `mypy --strict` clean.
+- **[Exoplanet Hunter](https://github.com/DhanushAleti/exoplanet-hunter-tess)**: a transit search over NASA TESS light curves: stitch, flatten, run a BLS periodogram, log candidates.
+- **[GPT from scratch](https://github.com/DhanushAleti/gpt-from-scratch-dhanush)**: a character-level GPT rebuilt in PyTorch, following Andrej Karpathy’s tutorial.
 
-## Get In Touch
-
-Talk to me if you're an **Indian creator dealing with GST and foreign income** — that's
-who Raha is built for, and I want to hear where it falls short. Also open to design
-partners, collaborators, and anyone building at the intersection of AI and real products.
-
-- **Raha** — [raha-iota.vercel.app](https://raha-iota.vercel.app)
-- **LinkedIn** — [in/dhanushaleti](https://www.linkedin.com/in/dhanushaleti/)
-- **Email** — [aletidhanush9999@gmail.com](mailto:aletidhanush9999@gmail.com)
-
-<br/>
-
-<div align="center">
-<sub>Building in public from Hyderabad, India.</sub>
-</div>
+<sub><samp>Chennai, India · more at <a href="https://dhanushaleti.github.io">dhanushaleti.github.io</a></samp></sub>
